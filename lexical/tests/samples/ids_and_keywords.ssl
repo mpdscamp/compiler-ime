@@ -1,0 +1,4 @@
+var a:integer;
+var iffy:integer;      
+a = 10;
+if(a==10) { a = a + 1; }
